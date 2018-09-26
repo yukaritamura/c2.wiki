@@ -1,3 +1,5 @@
+----
+git apply <<'EOD'
 diff --git a/epr-15035b.ic31 b/epr-15035b.ic31
 index e9944bcd51e2d53701093143bac6feba1671d4ef..a2ae16e74f04987a1a8eaf2cbb1694f25b4d4587 100644
 GIT binary patch
@@ -15,3 +17,6 @@ pcmZo@;Am*z*uclem@t{2&6tsAvoo6|6O*4`a~;R_Iu6FB?*O1739|qI
 
 delta 34
 qcmZo@;Am*z*uclem_C`G&6sh+W@k1_CZ@C>&2=2x>o^#jz5@WW{R<!f
+
+EOD
+----
