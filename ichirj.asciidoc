@@ -1,4 +1,4 @@
-Status: Confirmed on an emulation
+Status: Confirmed on PCB
 ----
 git apply <<'EOD'
 diff --git a/epr-16885.ic31 b/epr-16885.ic31
