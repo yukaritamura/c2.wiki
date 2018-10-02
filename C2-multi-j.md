@@ -4,7 +4,7 @@
 |Borench            |borench       |common  |-        |as-is    |
 |Columns            |columns       |world   |columnsj |[confirmed](https://github.com/yukaritamura/c2/wiki/columnsj)|
 |Columns II         |columns2      |world   |column2j |[confirmed](https://github.com/yukaritamura/c2/wiki/column2j)|
-|Ichidant-R         |ichir         |world   |ichirj   |[done](https://github.com/yukaritamura/c2/wiki/ichirj)|
+|Ichidant-R         |ichir         |world   |ichirj   |[confirmed](https://github.com/yukaritamura/c2/wiki/ichirj)|
 |Poto Poto          |potopoto      |japan   |-        |as-is    |
 |Puyo Puyo          |puyo          |world   |puyoj    |[confirmed](https://github.com/yukaritamura/c2/wiki/puyoj)|
 |Puyo Puyo 2        |puyopuy2      |japan   |-        |as-is    |
