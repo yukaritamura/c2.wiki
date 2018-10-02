@@ -1,4 +1,4 @@
-Status: Confirmed on an emulation
+Status: Confirmed on PCB
 ----
 git apply <<'EOD'
 diff --git a/epr-13361.ic32 b/epr-13361.ic32
