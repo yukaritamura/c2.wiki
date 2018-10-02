@@ -1,4 +1,4 @@
-Confirmed on an emulation
+Confirmed on PCB
 ----
 git apply <<'EOD'
 diff --git a/epr-16795.ic32 b/epr-16795.ic32
