@@ -9,7 +9,7 @@
 |Puyo Puyo          |puyo          |world   |puyoj    |[confirmed](https://github.com/yukaritamura/c2/wiki/puyoj)|
 |Puyo Puyo 2        |puyopuy2      |japan   |-        |as-is    |
 |Ribbit!            |ribbit        |common  |-        |as-is    |
-|Stack Columns      |stkclmns      |world   |stkclmnsj|*not yet*|
+|Stack Columns      |stkclmns      |world   |stkclmnsj|[done](https://github.com/yukaritamura/c2/wiki/stkclmnsj)|
 |Tant-R	            |tantr         |japan   |-        |as-is    |
 |Thunder Force AC   |tfrceac       |world   |tfrceacj |darksoft |
 |Twin Squash        |twinsqua      |common  |-        |as-is    |
