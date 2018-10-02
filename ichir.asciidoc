@@ -1,0 +1,25 @@
+Status: Confirmed on an emulation
+----
+git apply <<'EOD'
+diff --git a/epr-16885.ic31 b/epr-16885.ic31
+index a10b10996f9910d559b8f7a149e9f3b9549f3f9d..a248b9db29f2b952cf589c10d523c777e08d20e7 100644
+GIT binary patch
+delta 44
+rcmZo@P-tjS*uc!nSlG<M+Rnnt2*gZ4%nZaVKnxON+s?wu{^u6}=5`7x
+
+delta 44
+rcmZo@P-tjS*uc!n$kNQh+Rnnt2*gZ4%nZaVKnxON+s?wu{^u6}*Zc{*
+
+diff --git a/epr-16886.ic32 b/epr-16886.ic32
+index 0426eeb0a534bf25224917eae4c3ca443596c98a..636947345ebe8ea880eea779f5b47ec2cb13ffe2 100644
+GIT binary patch
+delta 57
+zcmZo@P-tjS*l>c8F=6sa#z~9`n`4-kGco!#v#_?aurdNM6A&{4F$)lb#Mrj8u(JR8
+F1pw%{4>AA%
+
+delta 57
+zcmZo@P-tjS*l>c8F@5q$#z~Cnn`4-kGcl$$v#_?aurdNM6A&{4F$)lb#Mrj8u(JR8
+F1pw|)4_E*I
+
+EOD
+----
