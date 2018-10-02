@@ -1,4 +1,4 @@
-Status: Confirmed on an emulation
+Status: Confirmed on PCB
 ----
 git apply <<'EOD'
 git diff --binary
