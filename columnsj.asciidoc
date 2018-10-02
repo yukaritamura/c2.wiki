@@ -1,0 +1,16 @@
+----
+git apply <<'EOD'
+git diff --binary
+diff --git a/epr-13112.ic32 b/epr-13112.ic32
+index 903dc28834da0ab5a11f40bedf84dcbcc392b8fa..e953d3d95bb133f0f92ade67f1f51d667e61aeab 100644
+GIT binary patch
+delta 61
+zcmZo@;Am*z*bvLlm@v6f*lqI?{yWT!37Z>*nHZrWr$mH-B49}siK$EwW|Q<XX~w4j
+Da0?U0
+
+delta 61
+zcmZo@;Am*z*bvLlm_E5t*lqI?{yWT!>6;scnHZrWr$mH-B49}siK$EwW|Q<XX~w4j
+DbXF7T
+
+EOD
+----
