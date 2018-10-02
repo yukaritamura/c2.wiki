@@ -1,3 +1,4 @@
+Status: Confirmed on PCB
 ----
 git apply <<'EOD'
 diff --git a/epr-15035b.ic31 b/epr-15035b.ic31
