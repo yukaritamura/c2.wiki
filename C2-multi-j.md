@@ -1,0 +1,16 @@
+| Title             | Original Set | Region | J Set   | Status  |
+--------------------|--------------|--------|---------|----------
+|Bloxeed            |bloxeedc      |common  |-        |as-is    |
+|Borench            |borench       |common  |-        |as-is    |
+|Columns            |columns       |world   |columnsj |*not yet*|
+|Columns II         |columns2      |world   |column2j |*not yet*|
+|Ichidant-R         |ichir         |world   |ichirj   |*not yet*|
+|Poto Poto          |potopoto      |japan   |-        |as-is    |
+|Puyo Puyo          |puyo          |world   |puyoj    |[done](https://github.com/yukaritamura/c2/wiki/puyoj)|
+|Puyo Puyo 2        |puyopuy2      |japan   |-        |as-is    |
+|Ribbit!            |ribbit        |common  |-        |as-is    |
+|Stack Columns      |stkclmns      |world   |stkclmnsj|*not yet*|
+|Tant-R	            |tantr         |japan   |-        |as-is    |
+|Thunder Force AC   |tfrceac       |world   |tfrceacj |darksoft |
+|Twin Squash        |twinsqua      |common  |-        |as-is    |
+|Zunzunkyou no yabou|zunkyou       |japan   |-        |as-is    |
