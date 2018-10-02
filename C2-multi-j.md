@@ -2,11 +2,11 @@
 --------------------|--------------|--------|---------|----------
 |Bloxeed            |bloxeedc      |common  |-        |as-is    |
 |Borench            |borench       |common  |-        |as-is    |
-|Columns            |columns       |world   |columnsj |*not yet*|
+|Columns            |columns       |world   |columnsj |[done](https://github.com/yukaritamura/c2/wiki/columnsj)|
 |Columns II         |columns2      |world   |column2j |*not yet*|
 |Ichidant-R         |ichir         |world   |ichirj   |*not yet*|
 |Poto Poto          |potopoto      |japan   |-        |as-is    |
-|Puyo Puyo          |puyo          |world   |puyoj    |[done](https://github.com/yukaritamura/c2/wiki/puyoj)|
+|Puyo Puyo          |puyo          |world   |puyoj    |[confirmed](https://github.com/yukaritamura/c2/wiki/puyoj)|
 |Puyo Puyo 2        |puyopuy2      |japan   |-        |as-is    |
 |Ribbit!            |ribbit        |common  |-        |as-is    |
 |Stack Columns      |stkclmns      |world   |stkclmnsj|*not yet*|
