@@ -1,3 +1,4 @@
+Status: Confirmed on an emulation
 ----
 git apply <<'EOD'
 git diff --binary
